@@ -1,0 +1,5 @@
+defect_type,count,example_ids
+missing_category,,
+duplicate_message_text,,
+priority_out_of_range,,
+same_text_different_category,,

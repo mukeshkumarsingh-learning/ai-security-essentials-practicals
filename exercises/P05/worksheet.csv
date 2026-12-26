@@ -1,0 +1,7 @@
+scenario,expected_loss_per_year,after_safeguard,rank_before
+Misrouted urgent complaint,,,
+Customer details shown to wrong staff,,,
+Unnoticed model update changes behaviour,,,
+Supplier outage for two days,,,
+Poisoned reference documents,,,
+Staff trust the tool too much,,,

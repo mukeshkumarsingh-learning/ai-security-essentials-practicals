@@ -1,0 +1,13 @@
+component,directly_relied_on_by_count,total_affected_if_it_fails
+order_form,,
+support_inbox,,
+classifier_model,,
+hosted_model_service,,
+order_database,,
+staff_dashboard,,
+email_gateway,,
+identity_login,,
+reference_documents,,
+translation_service,,
+logging_store,,
+payment_provider,,

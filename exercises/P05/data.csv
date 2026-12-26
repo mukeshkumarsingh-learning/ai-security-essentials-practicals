@@ -1,0 +1,7 @@
+scenario,chance_per_year,loss_if_it_happens,loss_cut_by_proposed_safeguard
+Misrouted urgent complaint,0.3,2000,0.5
+Customer details shown to wrong staff,0.02,20000,0.6
+Unnoticed model update changes behaviour,0.2,5000,0.4
+Supplier outage for two days,0.25,3000,0.3
+Poisoned reference documents,0.02,15000,0.5
+Staff trust the tool too much,0.4,1000,0.2

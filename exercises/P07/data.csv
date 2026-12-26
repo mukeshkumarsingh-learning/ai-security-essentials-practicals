@@ -1,0 +1,15 @@
+component,depends_on
+order_form,identity_login
+support_inbox,email_gateway
+support_inbox,classifier_model
+classifier_model,hosted_model_service
+classifier_model,reference_documents
+staff_dashboard,identity_login
+staff_dashboard,order_database
+staff_dashboard,classifier_model
+order_form,order_database
+order_form,payment_provider
+support_inbox,translation_service
+translation_service,hosted_model_service
+staff_dashboard,logging_store
+classifier_model,logging_store
