@@ -33,7 +33,7 @@ A one-click download of all exercises is attached to the v1.0 release.
 
 ## How to use
 
-New here? Start with the welcome video on the course channel. Repository: [https://github.com/mukeshkumarsingh-learning/ai-security-practicals](https://github.com/mukeshkumarsingh-learning/ai-security-essentials-practicals)
+New here? Start with the welcome video on the course channel. Repository: https://github.com/mukeshkumarsingh-learning/ai-security-essentials-practicals
 
 1. Watch the matching practical video on the course channel, pausing when it tells you to.
 2. Open the exercise folder. Read README.md, then work from data.csv and record your answers in worksheet.csv (or on paper).
